@@ -1,0 +1,8 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+pokemon.zip
+PokemonData/
+training_set/
+test_set/
+*.keras
