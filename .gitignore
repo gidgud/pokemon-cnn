@@ -6,3 +6,4 @@ PokemonData/
 training_set/
 test_set/
 *.keras
+course-plan.md
